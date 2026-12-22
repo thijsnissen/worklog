@@ -1,6 +1,6 @@
 [versions]
 dotenv-kotlin = "6.6.0"
-h2-database = "2.5.252"
+h2-database = "2.6.260"
 h2-r2dbc = "1.1.0.RELEASE"
 jackson-module-kotlin = "3.3.1"
 jib = "3.5.6"
