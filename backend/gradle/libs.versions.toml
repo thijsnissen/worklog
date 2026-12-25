@@ -17,7 +17,7 @@ reactor-test = "3.9.1"
 semver = "0.1.0-SNAPSHOT"
 spring-boot = "4.2.1"
 springdoc-openapi-plugin = "2.1.0"
-springdoc-openapi-webflux = "3.3.0"
+springdoc-openapi-webflux = "3.3.1"
 swagger = "3.0.0"
 
 [libraries]
